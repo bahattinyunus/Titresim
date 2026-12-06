@@ -549,3 +549,7 @@ Katkı sağlamak için lütfen bir **Pull Request (PR)** açın ya da bir **Issu
 ## 📄 Lisans
 
 Bu proje [MIT Lisansı](LICENSE) altında açık kaynaklı olarak sunulmuştur. Özgürce inceleyebilir, geliştirebilir ve paylaşabilirsiniz.
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>

@@ -550,10 +550,12 @@ Katkı sağlamak için lütfen bir **Pull Request (PR)** açın ya da bir **Issu
 
 Bu proje [MIT Lisansı](LICENSE) altında açık kaynaklı olarak sunulmuştur. Özgürce inceleyebilir, geliştirebilir ve paylaşabilirsiniz.
 
+---
+
 <!-- ARAT-DYNAMICS-BRAND -->
 <p align="center">
   <a href="https://github.com/ARAT-DYNAMICS">
-    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-SOFTWARE%20%26%20OPEN%20SOURCE-111827?style=for-the-badge" alt="Software & Open Source" />
+    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-SOFTWARE%20%26%20OPEN%20SOURCE-111827?style=for-the-badge" alt="Arat Dynamics" />
   </a>
 </p>
 
